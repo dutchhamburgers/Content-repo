@@ -1,5 +1,84 @@
 [
   {
+    "slug": "ncsc-cbs-ai-gebruik-bedrijven-verdubbeld-2026",
+    "title": "AI-gebruik door bedrijven ruim verdubbeld",
+    "publishedAt": "2026-11-26",
+    "source": "NCSC",
+    "language": "nl",
+    "originalUrl": "https://www.ncsc.nl/nieuws/ai-gebruik-door-bedrijven-ruim-verdubbeld",
+    "quote": "Gevoelige bedrijfsgegevens kunnen onbedoeld bij een externe AI-provider terechtkomen en uitlekken",
+    "summary": "Het Nationaal Cyber Security Centrum reageert op nieuwe CBS-cijfers waaruit blijkt dat AI-gebruik onder Nederlandse bedrijven in 2026 ruim is verdubbeld. Van de bedrijven die AI gebruiken, zet inmiddels 30% deze technologie in voor boekhouding, controle en financieel beheer, tegenover 17% in 2025. Het NCSC waarschuwt voor onbedoelde verstrekking van bedrijfsgegevens aan externe aanbieders en voor AI-agenten die persoonsgegevens buiten hun toegestane scope verwerken. Het adviseert organisaties risico's per toepassing te beoordelen en passende technische, contractuele en organisatorische maatregelen te treffen.",
+    "relevanceBullets": [
+      "Door de groei van AI in financiële en administratieve processen wordt voorafgaande controle van vertrouwelijke gegevens steeds belangrijker.",
+      "De waarschuwing van het NCSC ondersteunt dataminimalisatie vóór verzending aan externe AI-aanbieders, als aanvulling op contractuele afspraken."
+    ],
+    "tags": [
+      "data-leakage",
+      "governance",
+      "security",
+      "data-protection"
+    ]
+  },
+  {
+    "slug": "gpa-privacytoezichthouders-pseudonimisering-ai-agenten-2026",
+    "title": "Privacytoezichthouders noemen pseudonimisering vóór AI-agentgebruik als beschermingsmaatregel",
+    "publishedAt": "2026-11-20",
+    "source": "CNIL / Global Privacy Assembly",
+    "language": "en",
+    "originalUrl": "https://cnil.fr/en/48th-gpa",
+    "quote": "pseudonymizing data before it can be accessed by an AI agent",
+    "summary": "Tijdens de Global Privacy Assembly van november 2026 namen privacytoezichthouders een resolutie aan over bescherming van persoonsgegevens bij AI-agenten. Daarin wordt pseudonimisering voordat een AI-agent toegang krijgt tot gegevens expliciet genoemd als mogelijke maatregel, naast dataminimalisatie, toegangsbeperking en menselijk toezicht. De passage staat op pagina 5 van de officiële resolutie (PDF): https://globalprivacyassembly.com/wp-content/uploads/2026/11/Resolution-on-Privacy-protective-Agentic-AI.pdf. Het gaat om een internationale beleidsaanbeveling, niet om een nieuwe rechtstreeks bindende wet.",
+    "relevanceBullets": [
+      "Nederlandse organisaties die AI-agenten toegang geven tot bijvoorbeeld klantdossiers, HR-gegevens of CRM-systemen moeten beoordelen of die agenten meer persoonsgegevens kunnen inzien dan noodzakelijk.",
+      "De resolutie ondersteunt de aanpak van PseudoAI om identificerende gegevens vóór AI-verwerking te pseudonimiseren; voor autonome agenten zijn daarnaast passende integraties en toegangsbeveiliging nodig."
+    ],
+    "tags": [
+      "privacy",
+      "governance",
+      "data-protection"
+    ]
+  },
+  {
+    "slug": "klantgesprekken-opgenomen-voor-training-niet-automatisch-ai-training",
+    "title": "‘Voor trainingsdoeleinden’ opgenomen klantgesprekken zijn niet zomaar bruikbaar voor AI-training",
+    "publishedAt": "2026-11-18",
+    "source": "Security.NL / Arnoud Engelfriet",
+    "language": "nl",
+    "originalUrl": "https://www.security.nl/posting/962165/Mag%2Been%2Bgesprek%2Bopgenomen%2B%27voor%2Btrainingsdoeleinden%27%2Book%2Bvoor%2Bhet%2Btrainen%2Bvan%2BAI%2B%2Bworden%2Bgebruikt%3F",
+    "quote": "Wie persoonsgegevens verwerkt, moet duidelijk zijn",
+    "summary": "In een Nederlandse juridische vraag-en-antwoordrubriek legt ICT-jurist Arnoud Engelfriet uit waarom de mededeling dat een klantenservicegesprek ‘voor trainingsdoeleinden’ kan worden opgenomen niet vanzelf toestemming of een toereikende rechtvaardiging biedt voor het trainen van AI-modellen. Mensen verwachten bij die formulering doorgaans training van medewerkers, niet gebruik van hun gesprekken als AI-trainingsmateriaal. Volgens de jurist moet AI-gebruik expliciet worden toegelicht; ook dan moet de verwerking zelfstandig rechtmatig zijn. Dit betreft juridische duiding, niet een vastgesteld incident of besluit van een toezichthouder.",
+    "relevanceBullets": [
+      "Nederlandse klantenservices en andere organisaties met opgenomen gesprekken moeten doelbinding, informatieplicht en grondslag opnieuw beoordelen voordat zij AI-training overwegen.",
+      "Bij AI-analyse van transcripties kan PseudoAI helpen identificerende gegevens vooraf te vervangen, maar pseudonimisering legitimeert geen onrechtmatig trainingsdoel."
+    ],
+    "tags": [
+      "privacy",
+      "compliance",
+      "governance",
+      "data-protection"
+    ]
+  },
+  {
+    "slug": "ibestuur-chatgpt-gesprekken-ambtenaren-woo-2026",
+    "title": "Ook ChatGPT-gesprekken van ambtenaren kunnen openbaar worden via Woo",
+    "publishedAt": "2026-10-30",
+    "source": "iBestuur",
+    "language": "nl",
+    "originalUrl": "https://ibestuur.nl/data-en-ai/toepassingen/gesprekken-van-ambtenaren-met-chatgpt-kunnen-openbaar-worden",
+    "quote": "Ook informatie die tijdens de voorbereiding is vastgelegd, kan onder de Woo vallen.",
+    "summary": "iBestuur bespreekt met een jurist van ICTRecht hoe de Wet open overheid en de Archiefwet kunnen gelden voor gesprekken van ambtenaren met generatieve AI. Bij beleidsvoorbereiding kunnen volgens deze juridische duiding niet alleen de uiteindelijke stukken, maar ook prompts en AI-antwoorden onder de Woo vallen; bij gedeelde chats kunnen bovendien bewaarplichten gelden. Uitzonderingsgronden voor persoonsgegevens en bedrijfsvertrouwelijke informatie blijven van toepassing. De publicatie laat zien dat overheidsorganisaties afspraken moeten maken over de inhoud, bewaring en eventuele openbaarmaking van AI-gesprekken.",
+    "relevanceBullets": [
+      "AI-prompts kunnen onderdeel worden van een overheidsdossier, waardoor onnodige persoonsgegevens in prompts ook extra beheervraagstukken opleveren.",
+      "Dataminimalisatie vóór AI helpt onnodige gevoelige inhoud in chats te vermijden, zonder wettelijke bewaar- en openbaarmakingsplichten te vervangen."
+    ],
+    "tags": [
+      "privacy",
+      "governance",
+      "compliance",
+      "data-protection"
+    ]
+  },
+  {
     "slug": "302-ai-data-breach-17-million-files-exposed",
     "title": "Security breach at AI aggregator exposes over 18 million files, including some very embarrassing chat records",
     "publishedAt": "2026-10-22",
